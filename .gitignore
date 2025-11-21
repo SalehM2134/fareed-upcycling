@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+
+# Database (don't commit local DB)
+*.sqlite
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Reports (generated files)
+reports/*.xlsx
+
+# Uploads (user files)
+uploads/*
+
+# Keep empty folders
+!uploads/.gitkeep
+!reports/.gitkeep
